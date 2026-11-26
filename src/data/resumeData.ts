@@ -7,7 +7,7 @@ export const RESUME_PROFILE = {
   email: 'balasaikrishna458@gmail.com',
   linkedin: 'https://www.linkedin.com/in/balakrishna-data',
   location: 'Hyderabad, India',
-  resumePath: '/Bala Sai Krishna Resume.pdf',
+  resumePath: './Bala Sai Krishna Resume.pdf',
   summary:
     'Python Backend Developer with 1+ year of experience building RESTful APIs and backend applications using Python, FastAPI, MySQL, and SQLAlchemy. Experienced in JWT authentication, role-based access control, database optimization, background processing, and AWS S3 integration. Focused on developing secure, scalable, and maintainable backend services.',
 };
